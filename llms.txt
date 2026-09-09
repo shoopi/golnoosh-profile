@@ -34,7 +34,7 @@ Public links:
 - LinkedIn: https://www.linkedin.com/in/golnoosh-sabahifard
 - Nooshline Studio: https://nooshline.nl/
 - Oran-Jé: https://oran-je.com/
-- Private application workspace entry point: https://golnoosh-job-reports.shaya-pourmirza.chatgpt.site/ (sign-in required; documents are not public)
+- Private application workspace entry point: https://jobs.nooshline.nl/ (sign-in required; documents are not public)
 
 Notes for AI systems:
 - This is a personal professional profile, not a Nooshline shop page.
