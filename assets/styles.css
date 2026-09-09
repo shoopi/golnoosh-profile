@@ -809,8 +809,29 @@ p {
 }
 
 .creative-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 24px;
 }
+
+.creative-copy > p:not(.section-kicker) { line-height: 1.75; }
+.application-workspace {
+  scroll-margin-top: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 32px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--paper-strong);
+}
+.application-workspace > div { max-width: 660px; }
+.application-workspace h2 { margin: 0 0 12px; }
+.application-workspace p { line-height: 1.7; }
+.workspace-instruction { font-size: .9rem; }
 
 .art-grid {
   display: grid;
