@@ -785,9 +785,16 @@ p {
   background: rgba(255, 250, 242, 0.62);
 }
 
-.experience-list time {
+.experience-list time,
+.experience-status {
   color: var(--clay);
   font-weight: 850;
+}
+
+.experience-location {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
 }
 
 .experience-list ul {

@@ -9,10 +9,11 @@ Static profile and promo site for Golnoosh.
 
 ## Current Source Notes
 
-The profile copy is synthesized from the CV files in `CV/`, with multidisciplinary project coordination and PMO
-support as the leading angle and ESG/sustainability, supply chain planning, smart mobility, urban research, transport
-coordination, system dynamics, founder-led ecommerce, sales support, customer operations, project planner and
-cover-letter variants as supporting evidence.
+The profile leads with Golnoosh's current role as Transport Coordinator at Samsung SDS. The role summary draws on
+[Samsung SDS's Transport Coordinator Front Office posting](https://www.linkedin.com/jobs/view/4463367764/).
+The CV files in `CV/` support her wider experience in project coordination, PMO support, sustainability and ESG,
+supply chain planning, smart mobility, urban research, system dynamics, founder-led ecommerce, sales support and
+customer operations.
 Private address, phone and email details from the CVs are intentionally not published on the website. Public contact
 routing is limited to LinkedIn.
 
