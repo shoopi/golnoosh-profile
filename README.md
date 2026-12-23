@@ -9,7 +9,8 @@ Static profile and promo site for Golnoosh.
 
 ## Current Source Notes
 
-The profile leads with Golnoosh's current role as Transport Coordinator at Samsung SDS. The role summary draws on
+The profile covers Golnoosh's transport coordination at Samsung SDS, her broader project coordination work, and her
+art at [Nooshline Studio](https://nooshline.nl/about/). The Samsung SDS role summary draws on
 [Samsung SDS's Transport Coordinator Front Office posting](https://www.linkedin.com/jobs/view/4463367764/).
 The CV files in `CV/` support her wider experience in project coordination, PMO support, sustainability and ESG,
 supply chain planning, smart mobility, urban research, system dynamics, founder-led ecommerce, sales support and
@@ -17,9 +18,8 @@ customer operations.
 Private address, phone and email details from the CVs are intentionally not published on the website. Public contact
 routing is limited to LinkedIn.
 
-Nooshline and Oran-Je are referenced as founder/co-founder proof for entrepreneurship, product judgment, ecommerce
-operations and customer awareness. They support the personal profile; they are not the subject or visual identity of
-the site.
+The art portfolio features selected handmade jewellery from Nooshline Studio. Oran-Jé reflects her work as a
+co-founder in product selection, catalogue presentation and the customer experience.
 
 ## SEO and Legal Surface
 
